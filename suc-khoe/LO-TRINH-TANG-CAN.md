@@ -15,7 +15,7 @@
 | Ăn uống | Ăn mặn, **uống được sữa bò**. Dị ứng: ⬜ chưa xác nhận (đang giả định không có) |
 | Tình trạng hiện tại | Chán ăn, khó tiêu, chủ yếu uống sữa hạt và ăn ít cơm, hay thức khuya |
 | Yếu tố dễ sụt cân | Giờ giấc sinh hoạt thất thường, các đợt ốm, kỳ kinh nguyệt |
-| Ngày đầu kỳ kinh gần nhất, độ dài chu kỳ | ⬜ chưa có, cần bổ sung để dự báo trước |
+| Chu kỳ kinh nguyệt | Kỳ gần nhất bắt đầu 05/12/2026. Chu kỳ **không đều**, tạm ước 28–35 ngày. Dự báo kỳ tới khoảng 02–09/01/2027, kỳ sau khoảng 30/01–13/02 (có thể trùng sát Tết). Theo dõi chi tiết ở tab Mục tiêu của Sheet |
 | Nơi lưu dữ liệu | Google Sheet [Nhật ký tăng cân trước Tết 2027](https://docs.google.com/spreadsheets/d/1vhO82RoWW6HRlfyqPuF8GW6-RglMJcsE2exN-ZhmCik/edit): đây là nguồn dữ liệu chính, repo chỉ giữ lộ trình và skill |
 
 ## Mục tiêu theo từng giai đoạn
@@ -85,6 +85,8 @@ Agent phân tích bữa ăn dùng bảng này để biết mục tiêu của ng�
 - Chia thành 6–8 bữa nhỏ: cháo gà, cháo thịt bằm thêm trứng, súp, sữa, sinh tố.
 - Tạm ngừng tập. Khi đã khỏe 2 ngày thì quay lại mục tiêu cũ, **không ăn bù dồn**.
 - Đi khám nếu sốt quá 3 ngày, hoặc gần như không ăn uống được trong 24 giờ.
+
+**Dự báo kỳ kinh:** chu kỳ chưa đều nên em chỉ đưa ra một khoảng ngày, đã đặt trên Google Calendar và nhắc trước 3 ngày. Mỗi khi kỳ thực tế bắt đầu, em cập nhật lại dự báo theo ngày thật. Nếu kỳ sau cách kỳ trước hơn 35 ngày, hoặc bị trễ hay mất kỳ, chị nên đi khám phụ khoa. Ăn thiếu năng lượng kéo dài và thức khuya đều có thể làm chu kỳ rối loạn.
 
 Ghi dấu "x" vào cột Kỳ kinh hoặc Ốm ở tab Tổng ngày, để báo cáo tách riêng những ngày này khi đánh giá.
 

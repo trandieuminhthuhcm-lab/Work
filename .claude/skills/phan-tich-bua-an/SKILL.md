@@ -54,6 +54,13 @@ Mục tiêu là **giữ cân**, không phải tăng.
 - Khi chị báo "tới tháng", "đau bụng kinh", "bị cảm" hoặc tương tự: đánh "x" vào cột R (Kỳ kinh) hoặc S (Ốm) ở tab `Tổng ngày`, dòng của hôm nay.
 - Khi đã khỏe lại: quay về mục tiêu cũ, không ăn bù dồn.
 
+### Khi kỳ kinh thực tế bắt đầu
+Chu kỳ của chị không đều. Phần theo dõi chu kỳ nằm ở tab `Mục tiêu`, dòng 24 trở đi.
+1. Thêm một dòng "Thực tế" kèm ngày bắt đầu, rồi tính độ dài chu kỳ so với kỳ thực tế trước đó.
+2. Cập nhật các dòng dự báo. Kỳ tới = ngày bắt đầu + khoảng từ chu kỳ ngắn nhất đến dài nhất đã ghi; khi chưa đủ dữ liệu thì dùng 28–35 ngày.
+3. Trên Google Calendar, sửa sự kiện "🩸 Dự báo kỳ kinh" sắp tới cho khớp khoảng ngày mới (nhắc trước 3 ngày).
+4. Nếu chu kỳ dài hơn 35 ngày hoặc ngắn hơn 21 ngày: nhắc chị nhẹ nhàng nên đi khám phụ khoa.
+
 ## Định dạng trả lời (ngắn gọn, đọc trên điện thoại)
 
 ```
