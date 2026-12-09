@@ -1,0 +1,121 @@
+# Lộ trình tăng cân trước Tết 2027
+
+> Thư mục `suc-khoe/` là việc cá nhân, tách riêng với đội agent nội dung (A–F).
+> Kế hoạch dinh dưỡng tham khảo, không thay thế tư vấn y khoa.
+
+## Thông tin gốc
+
+| Mục | Giá trị |
+|---|---|
+| Ngày bắt đầu | 09/12/2026 |
+| Mốc kết thúc | Tết Nguyên Đán, 06/02/2027 (khoảng 8,5 tuần) |
+| Cân nặng ban đầu | 55 kg |
+| Mục tiêu | 59–60 kg (tăng 4–5 kg) |
+| Chiều cao | 170 cm → BMI ban đầu 19,0 (bình thường, sát ngưỡng thấp 18,5). Mục tiêu 59–60 kg → BMI khoảng 20,6 |
+| Ăn uống | Ăn mặn, **uống được sữa bò**. Dị ứng: ⬜ chưa xác nhận (đang giả định không có) |
+| Tình trạng hiện tại | Chán ăn, khó tiêu, chủ yếu uống sữa hạt và ăn ít cơm, hay thức khuya |
+| Yếu tố dễ sụt cân | Giờ giấc sinh hoạt thất thường, các đợt ốm, kỳ kinh nguyệt |
+| Chu kỳ kinh nguyệt | Kỳ gần nhất bắt đầu 05/12/2026. Chu kỳ **không đều**, tạm ước 28–35 ngày. Dự báo kỳ tới khoảng 02–09/01/2027, kỳ sau khoảng 30/01–13/02 (có thể trùng sát Tết). Theo dõi chi tiết ở tab Mục tiêu của Sheet |
+| Nơi lưu dữ liệu | Google Sheet [Nhật ký tăng cân trước Tết 2027](https://docs.google.com/spreadsheets/d/1vhO82RoWW6HRlfyqPuF8GW6-RglMJcsE2exN-ZhmCik/edit): đây là nguồn dữ liệu chính, repo chỉ giữ lộ trình và skill |
+
+## Mục tiêu theo từng giai đoạn
+
+Agent phân tích bữa ăn dùng bảng này để biết mục tiêu của ngày đang xét.
+
+| Giai đoạn | Thời gian | kcal/ngày | Đạm (P) | Béo (F) | Tinh bột (C) | Cân nặng kỳ vọng cuối giai đoạn |
+|---|---|---|---|---|---|---|
+| 1. Phục hồi tiêu hóa | 09/12 – 22/12 | 1.900 | 80 g | 63 g | 250 g | 56–56,5 kg |
+| 2. Tăng tốc | 23/12 – 05/01 | 2.300 | 90 g | 77 g | 310 g | 57–57,5 kg |
+| 3. Duy trì mức tăng | 06/01 – 06/02 | 2.500 | 95 g | 83 g | 340 g | 59–60 kg |
+
+**Vi chất mỗi ngày (mọi giai đoạn):**
+- Rau: ít nhất 300 g (khoảng 2 đĩa).
+- Trái cây: 1–2 phần.
+- Nhóm sữa hoặc sữa chua: 2 phần (để đủ canxi). Chị uống được sữa bò, nên ưu tiên sữa tươi và sữa chua Hy Lạp vì nhiều đạm hơn sữa hạt.
+- Thực phẩm giàu sắt (thịt bò, trứng, rau lá xanh đậm): ít nhất 1 lần.
+- Chất xơ: 20–25 g.
+- Nước: 1,8–2 lít, uống ngoài bữa ăn.
+
+## Phân bổ năng lượng theo bữa
+
+| Bữa | Giờ | Tỉ lệ | GĐ1 (1.900) | GĐ2 (2.300) | GĐ3 (2.500) |
+|---|---|---|---|---|---|
+| Sáng | 7:30 | 20% | 380 | 460 | 500 |
+| Phụ 1 (sinh tố) | 10:00 | 18% | 340 | 410 | 450 |
+| Trưa | 12:30 | 24% | 460 | 550 | 600 |
+| Phụ 2 | 15:30 | 12% | 230 | 280 | 300 |
+| Tối | 18:30 | 18% | 340 | 410 | 450 |
+| Phụ tối | 21:00 | 8% | 150 | 190 | 200 |
+
+**Sinh tố tăng cân (bản dùng sữa bò):** 250 ml sữa tươi không đường + 1 quả chuối + 30 g yến mạch + 1 muỗng canh bơ đậu phộng + 1 muỗng cà phê mật ong, khoảng 510 kcal và 18 g đạm. Ở giai đoạn 1 thì bỏ bơ đậu phộng, còn khoảng 410 kcal.
+
+**Giới hạn cho một bữa:** không quá khoảng 700 kcal. Nếu một bữa thiếu, phần thiếu được dồn sang các bữa sau, nhưng ưu tiên dạng uống (sinh tố, sữa) hoặc thêm một bữa phụ, không dồn thành một bữa quá to.
+
+## Lịch sinh hoạt
+
+| Giờ | Việc |
+|---|---|
+| 6:45–7:00 | Dậy, uống nước ấm hoặc nước gừng, ra ánh sáng tự nhiên 10 phút |
+| 7:30 | Ăn sáng |
+| 10:00 | Uống sinh tố tăng cân |
+| 12:30 | Ăn trưa, sau đó nghỉ trưa 20 phút |
+| 15:30 | Ăn phụ |
+| 17:00–17:45 | Tập tạ hoặc bodyweight (thứ 2, 4, 6), các ngày khác đi bộ 20 phút. Bắt đầu từ giai đoạn 2 |
+| 18:30 | Ăn tối (cách giờ ngủ ít nhất 3 tiếng) |
+| 21:00 | Uống ly sữa ấm |
+| 22:00 | Tắt màn hình |
+| 22:45–23:00 | Đi ngủ |
+
+**Cách chỉnh giờ ngủ:** cứ 3 ngày ngủ sớm hơn 30 phút, giữ giờ dậy cố định kể cả cuối tuần.
+
+## Ngày ốm và kỳ kinh
+
+Đây là hai thời điểm chị dễ sụt cân nhất. Mục tiêu trong những ngày này là **không để mất cân**, chưa cần tăng.
+
+**Mức sàn: tối thiểu 1.600 kcal mỗi ngày.** Không bắt buộc đạt mục tiêu của giai đoạn.
+
+**Kỳ kinh** (gồm 3–5 ngày trước kỳ và các ngày hành kinh):
+- Cân nặng có thể tăng ảo 0,5–1,5 kg do giữ nước. Không dùng số cân của tuần này để điều chỉnh calo, và ghi "kỳ kinh" vào tab Cân nặng.
+- Ăn món ấm và mềm: cháo, súp, phở, bún nước. Uống sữa ấm, nước gừng. Hạn chế đồ lạnh, cà phê, đồ quá mặn.
+- Bổ sung sắt mỗi ngày: thịt bò, trứng, rau dền, cải bó xôi; gan 1 lần mỗi tuần. Ăn kèm trái cây giàu vitamin C (cam, ổi) để hấp thu sắt tốt hơn.
+- Khi đau bụng hoặc chán ăn, chuyển phần calo còn thiếu sang dạng uống như sữa và sinh tố.
+
+**Khi ốm:**
+- Uống đủ nước và bù điện giải.
+- Chia thành 6–8 bữa nhỏ: cháo gà, cháo thịt bằm thêm trứng, súp, sữa, sinh tố.
+- Tạm ngừng tập. Khi đã khỏe 2 ngày thì quay lại mục tiêu cũ, **không ăn bù dồn**.
+- Đi khám nếu sốt quá 3 ngày, hoặc gần như không ăn uống được trong 24 giờ.
+
+**Dự báo kỳ kinh:** chu kỳ chưa đều nên em chỉ đưa ra một khoảng ngày, đã đặt trên Google Calendar và nhắc trước 3 ngày. Mỗi khi kỳ thực tế bắt đầu, em cập nhật lại dự báo theo ngày thật. Nếu kỳ sau cách kỳ trước hơn 35 ngày, hoặc bị trễ hay mất kỳ, chị nên đi khám phụ khoa. Ăn thiếu năng lượng kéo dài và thức khuya đều có thể làm chu kỳ rối loạn.
+
+Ghi dấu "x" vào cột Kỳ kinh hoặc Ốm ở tab Tổng ngày, để báo cáo tách riêng những ngày này khi đánh giá.
+
+## Quy tắc điều chỉnh hằng tuần
+
+Cân vào sáng thứ Hai và ghi vào tab Cân nặng của Google Sheet.
+- Từ tuần 3, nếu tăng dưới 0,3 kg/tuần: cộng thêm 200 kcal vào mục tiêu.
+- Nếu tăng trên 1 kg/tuần: trừ 200 kcal.
+- Nếu vòng eo tăng nhanh hơn vòng mông và đùi: tập thêm, không ăn thêm.
+- Không điều chỉnh theo tuần có kỳ kinh hoặc ốm. Khi đó so sánh với tuần sau.
+
+## Báo cáo tự động
+- **Hằng tuần:** tối thứ Hai, tổng kết tuần trước (từ thứ Hai đến Chủ nhật), kèm số cân sáng thứ Hai.
+- **Hằng tháng:** tối ngày 1, tổng kết tháng trước.
+- **Tổng kết cuối lộ trình:** tối 07/02/2027.
+- Báo cáo được ghi vào tab "Báo cáo" của Google Sheet và gửi thông báo về điện thoại.
+
+## Khi nào nên đi khám
+Cần đi khám nếu có một trong các dấu hiệu sau:
+- Chán ăn kéo dài quá 2–3 tuần dù đã ngủ sớm và ăn đúng giờ.
+- Đau thượng vị, ợ chua, buồn nôn thường xuyên.
+- Sụt cân không rõ lý do, mệt nhiều, hoặc rối loạn kinh nguyệt.
+
+## Cách dùng hằng ngày
+1. Chụp ảnh bữa ăn **trước khi ăn**:
+   - Chụp thẳng từ trên xuống, đủ sáng, thấy hết các món trong một khung hình.
+   - Để kèm đũa, muỗng hoặc bàn tay trong ảnh để làm vật so sánh kích thước.
+   - Món nhiều tầng (tô bún, phở) thì chụp thêm một ảnh nghiêng.
+   - Ghi chú những thứ ảnh không thấy được: chiên hay hấp, có thêm dầu hay nước sốt, ăn hết hay bỏ lại bao nhiêu.
+2. Gửi ảnh cho Claude bằng cách kéo-thả file vào khung chat (dán ảnh hay bị lỗi). Ghi thêm giờ ăn và việc có ăn hết hay không.
+3. Claude ước lượng khối lượng, kcal và chất dinh dưỡng, ghi vào tab "Nhật ký bữa ăn" (tab Tổng ngày tự cộng), tính phần còn thiếu trong ngày, rồi gợi ý món cho các bữa còn lại.
+4. Cuối ngày, nói "tổng kết hôm nay". Claude sẽ hỏi giờ ngủ, việc tập luyện, tình trạng tiêu hóa, cảm giác thèm ăn, có đang kỳ kinh hay ốm không, ghi vào tab Tổng ngày, rồi đưa ra một việc cần cải thiện cho ngày mai.
