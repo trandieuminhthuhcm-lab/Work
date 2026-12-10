@@ -22,7 +22,9 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 - Chuyển khoản cho **Cao Thị Mỹ Linh (nội dung QR "KOVQR…")** = **sữa chua** (mục Đi chợ).
 - MoMo trả **Google 165.556đ** (cuối tháng, ví dụ 31/10 và 30/11) = **đăng ký hàng tháng**, mục Tạp hóa.
 - Chuyến **Be / Xanh SM** đi hoặc về **Trung Tâm Tiếng Anh** = đi học, mục Nhu cầu.
-- Đơn Shopee/TikTok không có ngày đặt trong ảnh: ước tính ngày đặt = **hạn đánh giá trừ khoảng 36 ngày**, ghi dấu "~" ở cột ngày.
+- Đơn Shopee/TikTok không có ngày đặt trong ảnh: ước tính ngày đặt = **hạn đánh giá trừ khoảng 33–36 ngày**, ghi dấu "~" ở cột ngày. Khi có sao kê thì lấy **ngày và số tiền trên sao kê** (bỏ dấu "~").
+- Sao kê VCB: dòng **"Ecom…VED…CashIn"** = quẹt thẻ ghi nợ VCB khi mua online (Shopee, ShopeeFood, Be, Xanh SM…), ghi cột D là "thẻ VCB" hoặc tên sàn, tiền ở cột H. Dòng **"Ecom…MOMO…CashIn"** = nạp MoMo. **Thẻ VCB Visa tại MOCAVN** = Grab. **ANTHROPIC CLAUDE SUB** = Claude hàng tháng (22,22 USD).
+- Một lần trừ thẻ có thể gộp nhiều đơn Shopee (cộng các đơn ra đúng số tiền trừ).
 - Đơn Shopee ghi "Đã hoàn tiền" thì không tính.
 - Đơn siêu thị: số tiền **trùng** với một giao dịch trong sao kê/ví = chuyển khoản (hoặc MoMo); **không trùng** = cà thẻ khác.
 - Cùng một món nhưng **khác ngày** là mua nhiều lần, không phải mua trùng.
