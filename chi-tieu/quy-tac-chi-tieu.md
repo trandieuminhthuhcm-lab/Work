@@ -22,8 +22,8 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 - **Claude**: thẻ VCB Visa, 22,22 USD, ngày 3 hằng tháng (khoảng 590–600k).
 - **YouTube Premium**: có thư chào mừng ngày 1/8/2026, nhưng chưa thấy dòng thu nào ghi tên YouTube trong sổ hay sao kê.
 
-## Chi phí kinh doanh Khuyết (tách riêng)
-- Chi phí làm hàng cho Khuyết (**vải, lụa, dây kéo, tiền may áo**…) ghi ở tab **"Chi phí Khuyết"**, không ghi ở mục Tạp hóa của tháng. Tab này có cột Tháng (số 11, 12…) và tự cộng theo tháng.
+## Chi phí kinh doanh (tách riêng)
+- Chi phí làm hàng cho Khuyết (**vải, lụa, dây kéo, tiền may áo**…) và chi phí **công việc UGC** (ví dụ iPad 3.550k ngày 29/11) ghi ở tab **"Chi phí kinh doanh"**, không ghi ở mục Tạp hóa của tháng. Tab này có cột Tháng (số 11, 12…) và tự cộng theo tháng.
 - Chưa tách: ship hàng, Claude/AI/Google, đồ bơi, nến thơm — chờ chị xác nhận.
 - **Tiền cọc được hoàn lại** (ví dụ xưởng cắt may trả cọc 29/11) **không tính là tiền vào**.
 
