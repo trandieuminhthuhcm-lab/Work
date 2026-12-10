@@ -22,6 +22,13 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 - **Claude**: thẻ VCB Visa, 22,22 USD, ngày 3 hằng tháng (khoảng 590–600k).
 - **YouTube Premium**: có thư chào mừng ngày 1/8/2026, nhưng chưa thấy dòng thu nào ghi tên YouTube trong sổ hay sao kê.
 
+## Cách tính từ 26/11/2026 (chị quy định)
+- Các khoản **chưa rõ là gì trước 26/11** không tính vào chi tiêu, cất ở tab **"Chưa rõ (không tính)"** để xem lại. Từ 26/11 trở đi phải rõ từng khoản.
+- **Chuyển khoản**: đối chiếu số tiền với **bill / sao kê**; chị nói số gần đúng (ví dụ "570 mấy") thì lấy số trên bill.
+- **Hoàn tiền** (Shopee) vào **ví ShopeePay**, không về ngân hàng.
+- Chị báo **hôm nào là trả hôm đó**.
+- Đơn Shopee **không thấy trừ** trong sao kê VCB = trả bằng **ShopeePay** (ghi cột D là "shopeepay").
+
 ## Chi phí kinh doanh (tách riêng)
 - Chi phí làm hàng cho Khuyết (**vải, lụa, dây kéo, tiền may áo**…) và chi phí **công việc UGC** (ví dụ iPad 3.550k ngày 29/11) ghi ở tab **"Chi phí kinh doanh"**, không ghi ở mục Tạp hóa của tháng. Tab này có cột Tháng (số 11, 12…) và tự cộng theo tháng.
 - Chưa tách: ship hàng, Claude/AI/Google, đồ bơi, nến thơm — chờ chị xác nhận.
