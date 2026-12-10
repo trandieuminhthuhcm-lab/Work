@@ -18,11 +18,18 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 
 ## Khoản định kỳ cần nhắc (kiểm tra mỗi khi ghi sổ)
 - **Netflix**: trả qua MoMo, 231k ngày 18/9 và 18/10, tăng lên **273k ngày 14/11**. Kỳ tiếp theo khoảng 14/12.
-- **Google**: MoMo **165.556đ** vào cuối tháng (30/9, 31/10, 30/11). Kỳ tiếp theo khoảng 30/12. Chưa rõ là gói nào.
+- **Google**: MoMo **165.556đ** vào cuối tháng (30/9, 31/10, 30/11). Chị đã **hủy ngày 10/12/2026**, không còn kỳ thu nữa. Chưa rõ là gói nào.
 - **Claude**: thẻ VCB Visa, 22,22 USD, ngày 3 hằng tháng (khoảng 590–600k).
 - **YouTube Premium**: có thư chào mừng ngày 1/8/2026, nhưng chưa thấy dòng thu nào ghi tên YouTube trong sổ hay sao kê.
 
+## Chi phí kinh doanh Khuyết (tách riêng)
+- Chi phí làm hàng cho Khuyết (**vải, lụa, dây kéo, tiền may áo**…) ghi ở tab **"Chi phí Khuyết"**, không ghi ở mục Tạp hóa của tháng. Tab này có cột Tháng (số 11, 12…) và tự cộng theo tháng.
+- Chưa tách: ship hàng, Claude/AI/Google, đồ bơi, nến thơm — chờ chị xác nhận.
+- **Tiền cọc được hoàn lại** (ví dụ xưởng cắt may trả cọc 29/11) **không tính là tiền vào**.
+
 ## Quy tắc nhận diện giao dịch
+- **Điện thoại** (mục Nhu cầu): 199k qua thẻ VCB ngày 26/11 (2 lần) là đóng tiền điện thoại.
+- Chuyển khoản cho **Nguyễn Thị Thu Hiền** (nội dung "MBTSW…"): chị đoán là **mua rau**, ghi mục Đi chợ.
 - Nạp ví (MoMo/ShopeePay) **17.000đ hoặc 26.000đ** = **phí ship Grab** mặc định.
 - Chuyển khoản cho **Nguyễn Mạnh Tuấn (QR 90073, VietinBank)** = **đi cà phê** (mục Nhu cầu).
 - Chuyển khoản cho **Cao Thị Mỹ Linh (nội dung QR "KOVQR…")** = **sữa chua** (mục Đi chợ).
