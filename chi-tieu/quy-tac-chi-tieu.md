@@ -16,6 +16,12 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
   - C139 (% chi so với thu) `=IF(M139=0,0,K139/M139)`
   Tạo tab tháng mới bằng cách nhân bản tab tháng trước rồi xóa dữ liệu cũ, để giữ công thức này.
 
+## Khoản định kỳ cần nhắc (kiểm tra mỗi khi ghi sổ)
+- **Netflix**: trả qua MoMo, 231k ngày 18/9 và 18/10, tăng lên **273k ngày 14/11**. Kỳ tiếp theo khoảng 14/12.
+- **Google**: MoMo **165.556đ** vào cuối tháng (30/9, 31/10, 30/11). Kỳ tiếp theo khoảng 30/12. Chưa rõ là gói nào.
+- **Claude**: thẻ VCB Visa, 22,22 USD, ngày 3 hằng tháng (khoảng 590–600k).
+- **YouTube Premium**: có thư chào mừng ngày 1/8/2026, nhưng chưa thấy dòng thu nào ghi tên YouTube trong sổ hay sao kê.
+
 ## Quy tắc nhận diện giao dịch
 - Nạp ví (MoMo/ShopeePay) **17.000đ hoặc 26.000đ** = **phí ship Grab** mặc định.
 - Chuyển khoản cho **Nguyễn Mạnh Tuấn (QR 90073, VietinBank)** = **đi cà phê** (mục Nhu cầu).
