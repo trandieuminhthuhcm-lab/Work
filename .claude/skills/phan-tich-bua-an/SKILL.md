@@ -23,6 +23,10 @@ Việc cá nhân, KHÔNG thuộc đội agent nội dung A–F. Không cần đ�
 - Ghi ngày dạng `YYYY-MM-DD` (Sheet tự hiểu là ngày). Múi giờ: Asia/Ho_Chi_Minh.
 - Nếu công cụ Google Sheets lỗi/ngắt: vẫn phân tích & trả lời, ghi rõ "chưa lưu được", lưu tạm nội dung dòng vào câu trả lời để ghi lại sau.
 
+## Thói quen và lựa chọn của chị (tôn trọng, không thuyết phục lại)
+- Mỗi ngày uống **1 ly pha chung** gồm 3 muỗng bột mè đen hạt sen và 1 gói Monie, **pha với nước**. Ly này khoảng 190 kcal, đạm 6 g, tinh bột 25 g, béo 7,8 g. Chị **không muốn pha với sữa**, nên không gợi ý đổi cách pha nữa.
+- Ăn theo mục tiêu 2.500 kcal ngay từ đầu (chị chọn ngày 10/12).
+
 ## Quy trình mỗi lần chị gửi ảnh/kể bữa ăn
 
 1. **Lấy bối cảnh hôm nay**: đọc dòng hôm nay ở tab `Tổng ngày` (mục tiêu kcal/đạm, đã ăn, cờ kỳ kinh/ốm) và các dòng hôm nay ở `Nhật ký bữa ăn`.
