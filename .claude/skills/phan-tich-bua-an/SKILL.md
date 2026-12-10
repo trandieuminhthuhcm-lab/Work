@@ -27,19 +27,21 @@ Việc cá nhân, KHÔNG thuộc đội agent nội dung A–F. Không cần đ�
 
 1. **Lấy bối cảnh hôm nay**: đọc dòng hôm nay ở tab `Tổng ngày` (mục tiêu kcal/đạm, đã ăn, cờ kỳ kinh/ốm) và các dòng hôm nay ở `Nhật ký bữa ăn`.
    Nếu hôm nay có cờ Kỳ kinh/Ốm → áp dụng chế độ ngày ốm/kỳ kinh (bên dưới).
-2. **Phân tích ảnh** (ảnh là file chị kéo-thả; nếu chỉ có đường dẫn thì dùng Read để xem):
+2. **Xác định giờ ăn**: giờ trong tên file ảnh (vd `20261210_055231`) là giờ UTC, **cộng thêm 7 tiếng** để ra giờ Việt Nam (05:52 → 12:52). Nếu chị nói giờ cụ thể thì dùng giờ chị nói.
+3. **Phân tích ảnh** (ảnh là file chị kéo-thả; nếu chỉ có đường dẫn thì dùng Read để xem):
    - Nhận diện từng món/thành phần.
-   - Ước lượng khối lượng bằng vật so sánh: chén cơm VN ≈ 11 cm (~150 g cơm khi đầy ngang miệng),
+   - Nếu ảnh có **cân điện tử**: dùng số trên cân (giả định đã trừ bì chén/đĩa; nếu số tăng dần khi thêm món thì lấy phần chênh lệch).
+   - Không có cân thì ước lượng khối lượng bằng vật so sánh: chén cơm VN ≈ 11 cm (~150 g cơm khi đầy ngang miệng),
      đĩa ăn ≈ 22–25 cm, muỗng canh, đũa, bàn tay (lòng bàn tay ≈ 100 g thịt/cá).
    - Tính kcal, P, C, F từ bảng tra; món không có trong bảng thì ước lượng theo thành phần và ghi "ước lượng".
    - Luôn tính phần **ẩn**: dầu xào/chiên, nước sốt, nước mắm đường, mỡ trong nước dùng.
    - Ghi **độ tin cậy** (Cao/TB/Thấp), sai số thường ±20–30%.
    - Chỉ hỏi lại tối đa 1–2 câu khi ảnh hưởng lớn tới kết quả (vd: "chị ăn hết không?", "chiên hay hấp?").
      Không chắc mà không hỏi thì nêu rõ giả định.
-3. **Ghi Sheet**: `append_values` một dòng vào `'Nhật ký bữa ăn'!A:M`. Ăn không hết → ghi theo phần thực ăn.
+4. **Ghi Sheet**: `append_values` một dòng vào `'Nhật ký bữa ăn'!A:M`. Ăn không hết → ghi theo phần thực ăn.
    Sửa bữa đã ghi → sửa đúng dòng đó, không thêm dòng trùng.
-4. **Tính còn thiếu**: mục tiêu (hoặc sàn 1.600 kcal nếu ốm/kỳ kinh) − đã ăn, cho kcal, đạm, rau (300 g), trái cây (1–2 phần), sữa (2 phần).
-5. **Gợi ý bữa còn lại**:
+5. **Tính còn thiếu**: mục tiêu (hoặc sàn 1.600 kcal nếu ốm/kỳ kinh) − đã ăn, cho kcal, đạm, rau (300 g), trái cây (1–2 phần), sữa (2 phần).
+6. **Gợi ý bữa còn lại**:
    - Chia phần thiếu cho các bữa còn lại theo tỉ lệ ở tab `Mục tiêu`.
    - Mỗi bữa không quá ~700 kcal; dư thì đẩy sang dạng uống (sinh tố, sữa tươi) hoặc thêm bữa phụ.
    - Mỗi bữa đưa **2–3 lựa chọn** quen thuộc, dễ mua/dễ nấu, dễ tiêu (hấp/luộc/kho/hầm), kèm kcal + P.
