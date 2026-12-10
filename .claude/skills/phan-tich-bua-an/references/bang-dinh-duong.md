@@ -85,3 +85,10 @@ Dùng làm mốc thống nhất giữa các lần ước lượng. Sai số th�
 | Hạt sen khô (nấu chín) | 30 g khô | 100 | 5 | 0,6 (C 19) |
 | Sữa hạt tự làm (đậu nành + mè + điều, ít đường) | 250 ml | 200 | 9 | 11 |
 | Nước mắm đường (chấm) | 2 muỗng canh | 40 | 1 | 0 (C 9) |
+
+## Sản phẩm chị dùng hằng ngày (theo nhãn)
+| Sản phẩm | Khẩu phần | kcal | P | C | F | Ghi chú |
+|---|---|---|---|---|---|---|
+| Bột mè đen hạt sen (Thuần Chay) | 3 muỗng, giả định khoảng 30 g | 140 | 3,4 | 15 | 7,3 | Nhãn ghi 468 kcal/100 g. Có bột kem không sữa và 17,5 g đường mỗi 100 g. Nếu biết khối lượng thật của 1 muỗng thì tính lại |
+| Bột đậu nành nảy mầm Monie | 1 gói 15 g | 51 | 2,5 | 9,3 | khoảng 0,5 | Nhãn ghi 341 kcal/100 g. Dòng chất béo ghi "18,9mg" là lỗi nhãn; tính ngược từ kcal ra khoảng 3 g/100 g |
+| Pha với 200 ml sữa tươi thay cho nước | | +130 | +6,4 | +9 | +7 | Cộng thêm vào sản phẩm tương ứng |
