@@ -34,6 +34,14 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 - Chưa tách: ship hàng, Claude/AI/Google, đồ bơi, nến thơm — chờ chị xác nhận.
 - **Tiền cọc được hoàn lại** (ví dụ xưởng cắt may trả cọc 29/11) **không tính là tiền vào**.
 
+## Người nhận hay gặp trong sao kê (chỉ ghi tên, không ghi số tài khoản)
+- **Quán Kem Neo** (MB) = kem muối, cacao. **Anni Coffee** (ZaloPay) = cacao.
+- **Trần Văn Nuôi** (qua MoMo) = sửa xe. **Dương Anh Tuấn** = vịt quay. **Nguyễn Thị Cẩm Tiên** (TPBank) = vịt lộn.
+- **Nguyễn Thị Tân Huệ** (Sacombank) = nước dừa, trái dừa. **Hoa Sứ Đỏ** (MB) = rau. **Nguyễn Thị Liên** (Agribank) = tôm, mực.
+- **Công ty CP Sữa Việt Nam** = sữa cao đạm. **Công ty TNHH Waysstation** = phòng tập.
+- **Lê Thị Kim Nguyên** (ACB) = vải làm hàng Khuyết. **Tiệm Nail Alice** = làm móng. **King Food** = Kingfood.
+- Sao kê 16/11–25/11 đã đối chiếu đầy đủ (số dư khớp từng giao dịch).
+
 ## Quy tắc nhận diện giao dịch
 - **Điện thoại** (mục Nhu cầu): 199k qua thẻ VCB ngày 26/11 (2 lần) là đóng tiền điện thoại.
 - Chuyển khoản cho **Nguyễn Thị Thu Hiền** (nội dung "MBTSW…"): chị đoán là **mua rau**, ghi mục Đi chợ.
