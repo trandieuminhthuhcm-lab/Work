@@ -39,6 +39,39 @@ Bảng chia thành ba mốc chỉ để so tiến độ cân nặng. Mục tiêu
 - Chất xơ: 20–25 g.
 - Nước: 1,8–2 lít, uống ngoài bữa ăn.
 
+## Dinh dưỡng theo mục tiêu cơ thể (thêm ngày 10/12)
+
+Chị muốn tăng cân và có thêm: chất béo tốt, vòng 1 đầy đặn hơn, năng lượng để làm việc, dáng khỏe đẹp, tóc chắc và dày.
+
+| Nhóm | Mỗi ngày (2.500 kcal) | Phục vụ mục tiêu | Nguồn ưu tiên |
+|---|---|---|---|
+| Tinh bột | khoảng 340 g (55%), ưu tiên loại chậm | Năng lượng ổn định để làm việc, không tụt sức buổi chiều | Cơm (thêm gạo lứt hoặc khoai lang), yến mạch, bánh mì, bún, phở, chuối |
+| Đạm | 95 g (khoảng 1,7 g/kg), chia đều 20–30 g mỗi bữa chính | Cơ săn, dáng khỏe; tóc được cấu tạo từ đạm (keratin) | Trứng, cá, gà, bò, sữa tươi, sữa chua Hy Lạp, đậu hũ |
+| Chất béo | 83 g (30%), trong đó béo bão hòa dưới 28 g | Hormone nữ, hấp thu vitamin A, D, E, K, da và tóc bóng khỏe | Dầu ô liu, quả bơ, các loại hạt, bơ đậu phộng, cá béo (cá hồi, cá thu, cá nục), lòng đỏ trứng |
+| Chất xơ | 25 g | Tiêu hóa tốt, đỡ khó tiêu | Rau, trái cây, yến mạch, khoai |
+
+**Vi chất cho tóc** (thiếu những chất này là nguyên nhân rụng tóc hay gặp ở người ăn ít):
+
+| Chất | Vì sao cần | Nguồn ưu tiên và tần suất |
+|---|---|---|
+| Sắt | Thiếu sắt (ferritin thấp) là nguyên nhân số 1 gây rụng tóc ở nữ; mất thêm sắt mỗi kỳ kinh | Thịt bò 2–3 lần/tuần, gan 1 lần/tuần, trứng, rau dền, cải bó xôi. Ăn kèm vitamin C (cam, ổi, kiwi) |
+| Kẽm | Giúp tóc mọc và phục hồi | Thịt bò, hàu, hạt bí, hạt điều, trứng |
+| Omega-3 | Da đầu khỏe, tóc bóng | Cá béo 2 lần/tuần, hạt óc chó, hạt chia |
+| Biotin, B12 | Giúp tạo keratin | Trứng (1–2 quả/ngày), sữa, thịt, cá |
+| Vitamin D | Nang tóc cần vitamin D để hoạt động | Nắng sáng 10–15 phút, cá béo, trứng, sữa |
+| Canxi | Xương chắc, nhất là khi tập tạ | 2 phần sữa hoặc sữa chua mỗi ngày |
+
+**Checklist hằng tuần:** cá béo 2 lần · thịt bò 2–3 lần · gan 1 lần · trứng 1–2 quả/ngày · 1 nắm hạt mỗi ngày · rau xanh đậm mỗi ngày · trái cây giàu vitamin C mỗi ngày · 2 phần sữa mỗi ngày.
+
+**Nói thật về vòng 1:**
+- Kích thước ngực phần lớn do di truyền và hormone. Mô ngực chủ yếu là mỡ, nên khi tăng cân toàn thân, vòng 1 thường cũng đầy hơn một chút, nhưng không chọn được mỡ sẽ tích vào đâu.
+- Không có thực phẩm nào làm "nở ngực" một cách riêng biệt. Những sản phẩm hứa hẹn điều đó (mầm đậu nành liều cao, thuốc nội tiết) không có bằng chứng tốt và có thể ảnh hưởng hormone, nên tránh.
+- Cách hiệu quả nhất là tăng cân đều và tập ngực, lưng (hít đất, đẩy ngực với tạ, chèo tạ) để vòng 1 săn, nâng hơn, cộng thêm tư thế thẳng lưng.
+
+**Về tóc:**
+- Sau giai đoạn ăn thiếu, tóc có thể vẫn rụng nhiều thêm 2–3 tháng rồi mới giảm. Đó là độ trễ bình thường của chu kỳ tóc, không phải chế độ ăn mới không hiệu quả.
+- Nếu tóc rụng nhiều (trên khoảng 100 sợi mỗi ngày) kéo dài, nên khám da liễu và xét nghiệm ferritin, tuyến giáp, vitamin D.
+
 ## Phân bổ năng lượng theo bữa (2.500 kcal)
 
 | Bữa | Giờ | Tỉ lệ | kcal |

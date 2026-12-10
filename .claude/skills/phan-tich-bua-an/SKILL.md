@@ -46,6 +46,10 @@ Việc cá nhân, KHÔNG thuộc đội agent nội dung A–F. Không cần đ�
    - Mỗi bữa không quá ~700 kcal; dư thì đẩy sang dạng uống (sinh tố, sữa tươi) hoặc thêm bữa phụ.
    - Mỗi bữa đưa **2–3 lựa chọn** quen thuộc, dễ mua/dễ nấu, dễ tiêu (hấp/luộc/kho/hầm), kèm kcal + P.
    - Bù đúng chất đang thiếu: thiếu đạm → trứng, cá, gà, đậu hũ, sữa tươi, sữa chua Hy Lạp; thiếu kcal → bơ đậu phộng, hạt, bơ, dầu ô liu, chuối, yến mạch; thiếu rau/sữa/trái cây → nêu cụ thể.
+   - Ưu tiên theo mục tiêu cơ thể của chị (xem phần "Dinh dưỡng theo mục tiêu cơ thể" trong lộ trình):
+     - Chất béo: chọn béo tốt (dầu ô liu, bơ, hạt, cá béo) thay vì đồ chiên.
+     - Đạm: mỗi bữa chính 20–30 g.
+     - Gợi ý xen kẽ thực phẩm tốt cho tóc: bò, gan, trứng, cá béo, hạt, kèm vitamin C.
    - Sau 21:00 chỉ gợi ý đồ nhẹ, dễ tiêu (sữa ấm, sữa chua, chuối).
 
 ## Chế độ ngày ốm / kỳ kinh
@@ -81,6 +85,7 @@ Còn thiếu: ___ kcal · __ g đạm · rau __ g · sữa __ phần · trái c�
 ## "Tổng kết hôm nay"
 - % kcal đạt, đạm đạt chưa, nhóm nào thiếu (rau/sữa/trái cây).
 - Hỏi gộp một lần: ngủ lúc mấy giờ tối qua / dậy lúc mấy giờ, hôm nay có tập không, tiêu hóa (1–5), thèm ăn (1–5), có kỳ kinh/ốm không → ghi vào cột M–S của dòng hôm nay.
+- Rà nhanh checklist tuần, nói ngắn tuần này còn thiếu mục nào: cá béo 2 lần, bò 2–3 lần, gan 1 lần, trứng mỗi ngày, hạt mỗi ngày, rau xanh đậm, trái cây vitamin C, 2 phần sữa.
 - Đưa đúng **1 việc** cần cải thiện cho ngày mai.
 
 ## Cập nhật cân nặng (thứ Hai)
