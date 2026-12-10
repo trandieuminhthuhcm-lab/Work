@@ -80,4 +80,8 @@ Dùng làm mốc thống nhất giữa các lần ước lượng. Sai số th�
 | Bơ đậu phộng | 1 muỗng canh (16 g) | 95 | 4 | 8 |
 | Hạt điều / hạnh nhân | 25 g (~1 nắm nhỏ) | 145 | 5 | 12 |
 | Mật ong | 1 muỗng cà phê | 20 | 0 | 0 (C 6) |
+| Mè đen rang | 1 muỗng canh (10 g) | 57 | 2 | 5 |
+| Hạt óc chó | 15 g (~3 hạt) | 98 | 2 | 10 |
+| Hạt sen khô (nấu chín) | 30 g khô | 100 | 5 | 0,6 (C 19) |
+| Sữa hạt tự làm (đậu nành + mè + điều, ít đường) | 250 ml | 200 | 9 | 11 |
 | Nước mắm đường (chấm) | 2 muỗng canh | 40 | 1 | 0 (C 9) |
