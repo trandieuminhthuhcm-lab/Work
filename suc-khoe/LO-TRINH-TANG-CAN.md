@@ -18,15 +18,18 @@
 | Chu kỳ kinh nguyệt | Kỳ gần nhất bắt đầu 05/12/2026. Chu kỳ **không đều**, tạm ước 28–35 ngày. Dự báo kỳ tới khoảng 02–09/01/2027, kỳ sau khoảng 30/01–13/02 (có thể trùng sát Tết). Theo dõi chi tiết ở tab Mục tiêu của Sheet |
 | Nơi lưu dữ liệu | Google Sheet [Nhật ký tăng cân trước Tết 2027](https://docs.google.com/spreadsheets/d/1vhO82RoWW6HRlfyqPuF8GW6-RglMJcsE2exN-ZhmCik/edit): đây là nguồn dữ liệu chính, repo chỉ giữ lộ trình và skill |
 
-## Mục tiêu theo từng giai đoạn
+## Mục tiêu năng lượng
 
-Agent phân tích bữa ăn dùng bảng này để biết mục tiêu của ngày đang xét.
+> **10/12/2026: chị chọn ăn 2.500 kcal/ngày ngay từ đầu**, bỏ phương án tăng dần 1.900 → 2.300 → 2.500.
+> **Van an toàn:** nếu đầy bụng hoặc khó tiêu từ 2 ngày liền trở lên, tạm hạ xuống 2.200 kcal trong vài ngày rồi quay lại 2.500.
 
-| Giai đoạn | Thời gian | kcal/ngày | Đạm (P) | Béo (F) | Tinh bột (C) | Cân nặng kỳ vọng cuối giai đoạn |
-|---|---|---|---|---|---|---|
-| 1. Phục hồi tiêu hóa | 09/12 – 22/12 | 1.900 | 80 g | 63 g | 250 g | 56–56,5 kg |
-| 2. Tăng tốc | 23/12 – 05/01 | 2.300 | 90 g | 77 g | 310 g | 57–57,5 kg |
-| 3. Duy trì mức tăng | 06/01 – 06/02 | 2.500 | 95 g | 83 g | 340 g | 59–60 kg |
+| Mốc | kcal/ngày | Đạm (P) | Béo (F) | Tinh bột (C) | Cân nặng kỳ vọng |
+|---|---|---|---|---|---|
+| 10/12 – 22/12 | 2.500 | 95 g | 83 g | 340 g | 56,5–57 kg |
+| 23/12 – 05/01 | 2.500 | 95 g | 83 g | 340 g | 57,5–58 kg |
+| 06/01 – 06/02 | 2.500 | 95 g | 83 g | 340 g | 59–60 kg |
+
+Bảng chia thành ba mốc chỉ để so tiến độ cân nặng. Mục tiêu đang áp dụng luôn nằm ở tab Mục tiêu của Google Sheet.
 
 **Vi chất mỗi ngày (mọi giai đoạn):**
 - Rau: ít nhất 300 g (khoảng 2 đĩa).
@@ -36,18 +39,18 @@ Agent phân tích bữa ăn dùng bảng này để biết mục tiêu của ng�
 - Chất xơ: 20–25 g.
 - Nước: 1,8–2 lít, uống ngoài bữa ăn.
 
-## Phân bổ năng lượng theo bữa
+## Phân bổ năng lượng theo bữa (2.500 kcal)
 
-| Bữa | Giờ | Tỉ lệ | GĐ1 (1.900) | GĐ2 (2.300) | GĐ3 (2.500) |
-|---|---|---|---|---|---|
-| Sáng | 7:30 | 20% | 380 | 460 | 500 |
-| Phụ 1 (sinh tố) | 10:00 | 18% | 340 | 410 | 450 |
-| Trưa | 12:30 | 24% | 460 | 550 | 600 |
-| Phụ 2 | 15:30 | 12% | 230 | 280 | 300 |
-| Tối | 18:30 | 18% | 340 | 410 | 450 |
-| Phụ tối | 21:00 | 8% | 150 | 190 | 200 |
+| Bữa | Giờ | Tỉ lệ | kcal |
+|---|---|---|---|
+| Sáng | 7:30 | 20% | 500 |
+| Phụ 1 (sinh tố) | 10:00 | 18% | 450 |
+| Trưa | 12:30 | 24% | 600 |
+| Phụ 2 | 15:30 | 12% | 300 |
+| Tối | 18:30 | 18% | 450 |
+| Phụ tối | 21:00 | 8% | 200 |
 
-**Sinh tố tăng cân (bản dùng sữa bò):** 250 ml sữa tươi không đường + 1 quả chuối + 30 g yến mạch + 1 muỗng canh bơ đậu phộng + 1 muỗng cà phê mật ong, khoảng 510 kcal và 18 g đạm. Ở giai đoạn 1 thì bỏ bơ đậu phộng, còn khoảng 410 kcal.
+**Sinh tố tăng cân (bản dùng sữa bò):** 250 ml sữa tươi không đường + 1 quả chuối + 30 g yến mạch + 1 muỗng canh bơ đậu phộng + 1 muỗng cà phê mật ong, khoảng 510 kcal và 18 g đạm. 
 
 **Giới hạn cho một bữa:** không quá khoảng 700 kcal. Nếu một bữa thiếu, phần thiếu được dồn sang các bữa sau, nhưng ưu tiên dạng uống (sinh tố, sữa) hoặc thêm một bữa phụ, không dồn thành một bữa quá to.
 
