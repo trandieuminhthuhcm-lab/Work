@@ -42,6 +42,11 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 - **Lê Thị Kim Nguyên** (ACB) = vải làm hàng Khuyết. **Tiệm Nail Alice** = làm móng. **King Food** = Kingfood.
 - Sao kê 16/11–25/11 đã đối chiếu đầy đủ (số dư khớp từng giao dịch).
 
+## Chi cho cả nhà (4 người)
+- Chị mua **đồ ăn (đi chợ, Kingfood), nước xả, lau sàn** cho cả nhà **4 người**. Khi chị hỏi "chi cho mình tôi", tính **phần của chị = 1/4** các khoản này, không tính cả khoản.
+- Mục Đi chợ + cà thẻ Kingfood coi là chi chung. Đồ ăn ngoài, cà phê, ship, Grab coi là chi riêng của chị, trừ khi chị nói khác.
+- Chi phí kinh doanh (tab "Chi phí kinh doanh") luôn tách riêng, không tính vào chi cá nhân.
+
 ## Quy tắc nhận diện giao dịch
 - **Điện thoại** (mục Nhu cầu): 199k qua thẻ VCB ngày 26/11 (2 lần) là đóng tiền điện thoại.
 - Chuyển khoản cho **Nguyễn Thị Thu Hiền** (nội dung "MBTSW…"): chị đoán là **mua rau**, ghi mục Đi chợ.
