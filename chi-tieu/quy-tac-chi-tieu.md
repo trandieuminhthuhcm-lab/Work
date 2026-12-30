@@ -44,7 +44,9 @@ Link: https://docs.google.com/spreadsheets/d/1hEWfbRhrWTYZFSEvDlFr-NmbvxGqn-OYrb
 
 ## Chi cho cả nhà (4 người)
 - Chị mua **đồ ăn (đi chợ, Kingfood), nước xả, lau sàn** cho cả nhà **4 người**. Khi chị hỏi "chi cho mình tôi", tính **phần của chị = 1/4** các khoản này, không tính cả khoản.
-- Mục Đi chợ + cà thẻ Kingfood coi là chi chung. Đồ ăn ngoài, cà phê, ship, Grab coi là chi riêng của chị, trừ khi chị nói khác.
+- Mục Đi chợ + cà thẻ Kingfood coi là chi chung. Chị cũng xác nhận **chung cả nhà**: túi bóng, tăm chỉ, vịt quay, vịt lộn (cùng ăn thì chia 1/4).
+- **Riêng của chị (100%)**: đồ cho mèo (hạt mèo, khung leo trèo…) và **mừng cưới** (ví dụ 600k tiền mặt 14/11 đã tính trong Tạp hóa tháng 11).
+- Đồ ăn ngoài, cà phê, ship, Grab coi là chi riêng của chị, trừ khi chị nói khác.
 - Chi phí kinh doanh (tab "Chi phí kinh doanh") luôn tách riêng, không tính vào chi cá nhân.
 
 ## Quy tắc nhận diện giao dịch
